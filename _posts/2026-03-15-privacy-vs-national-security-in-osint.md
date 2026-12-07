@@ -6,9 +6,6 @@ categories: [osint]
 tags: [osint, privacy, data-brokers, data-breaches, policy]
 ---
 
-*Originally published on my Substack,
-[Null.if.i](https://nullifi.substack.com/p/privacy-vs-national-security-in-osint).*
-
 National security agencies rely heavily on OSINT because the modern world produces massive amounts of publicly available data. Social media posts, public records, forums, and news reporting all create a constant stream of information that analysts can study. In theory OSINT only uses publicly available data, but that does not mean there are no privacy concerns. The reality is that a lot of the information people generate online ends up being collected, packaged, and sold by companies long before a government analyst ever looks at it.
 
 Today there is an entire industry built around selling personal data. Data brokers collect information from apps, websites, purchase histories, and location tracking, then sell that data to advertisers, corporations, and sometimes government agencies. That means someone's personal data can move through multiple hands without them ever knowing it happened. When national security agencies pull from large commercial datasets, the line between "public information" and privately aggregated personal data becomes blurry.
@@ -18,3 +15,7 @@ Data breaches make this even more complicated. Massive breaches happen almost ev
 Because of this, transparency and oversight are necessary. Federal guidelines should clearly define what kinds of OSINT data can be collected, especially when it involves commercial data brokers or breached datasets. Independent oversight, congressional review, and judicial authorization for large-scale data analysis could help maintain accountability. Agencies could also release transparency reports that explain their OSINT practices without exposing operational details.
 
 National security is important, but it should not require citizens to unknowingly give up control of their personal information. A balance is possible, but only if privacy protections remain part of the conversation.
+
+---
+
+*Originally published on my Substack, [Null.if.i](https://nullifi.substack.com/p/privacy-vs-national-security-in-osint).*

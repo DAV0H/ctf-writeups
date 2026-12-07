@@ -6,9 +6,6 @@ categories: [osint]
 tags: [threat-intel, osint, handala, iran, healthcare, incident-analysis]
 ---
 
-*Originally published on my Substack,
-[Null.if.i](https://nullifi.substack.com/p/the-stryker-cyberattack-and-geopolitical).*
-
 ## Introduction
 
 Cyberattacks are no longer just isolated criminal events. In many cases they are connected to larger geopolitical tensions between countries, political groups, or ideological movements. One recent example is the cyberattack against Stryker Corporation in March 2026. Stryker is one of the largest medical technology companies in the United States and produces equipment, software, and services used by hospitals around the world. Because of the company's size and role in healthcare supply chains, a cyber incident affecting Stryker can have consequences that go far beyond a single organization.
@@ -97,3 +94,7 @@ Stryker Corporation. (2026a). *Current report (Form 8-K) cybersecurity incident 
 
 Stryker Corporation. (2026b). *Customer update regarding network disruption.*
 <https://www.stryker.com/us/en/about/news/2026/a-message-to-our-customers-03-2026.html>
+
+---
+
+*Originally published on my Substack, [Null.if.i](https://nullifi.substack.com/p/the-stryker-cyberattack-and-geopolitical).*
