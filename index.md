@@ -10,6 +10,9 @@ These are my write-ups of hands-on security challenges. Each one covers the
 scenario, the tools I used, how I found each answer, and what a defender could do
 to **detect or prevent** the attack in real life.
 
+I also post **OSINT and threat-intel analysis** of real-world incidents, like my
+breakdown of the [Stryker cyberattack]({{ site.baseurl }}{% post_url 2026-03-15-stryker-cyberattack-osint-overview %}).
+
 **My security tools:**
 [authlog-hunter](https://github.com/DAV0H/authlog-hunter) ·
 [phishing-analyzer](https://github.com/DAV0H/phishing-analyzer) ·

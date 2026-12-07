@@ -11,7 +11,7 @@ for years, and I'm most interested in **DFIR** and **threat intelligence**.
 **What I work with:** Linux, Python, Volatility, Wireshark, Autopsy, nmap, Sigma,
 MITRE ATT&CK
 
-**Find me:** [GitHub](https://github.com/DAV0H)
+**Find me:** [GitHub](https://github.com/DAV0H) · [Substack (Null.if.i)](https://nullifi.substack.com)
 
 ### Rules I follow in these write-ups
 

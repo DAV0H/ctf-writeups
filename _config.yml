@@ -2,8 +2,9 @@
 title: DAV0H's CTF Write-ups
 description: >-
   Walkthroughs of the forensics, DFIR and blue-team challenges I've solved on
-  TryHackMe, CyberDefenders, Blue Team Labs Online and more. What I did, what
-  I learned, and how I'd detect it.
+  TryHackMe, CyberDefenders, Blue Team Labs Online and more, plus OSINT and
+  threat-intel analysis of real incidents. What I did, what I learned, and how
+  I'd detect it.
 author: DAV0H
 url: "https://dav0h.github.io"
 baseurl: "/ctf-writeups"
