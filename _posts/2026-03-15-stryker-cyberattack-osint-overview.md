@@ -3,6 +3,7 @@ layout: post
 title: "The Stryker Cyberattack and Geopolitical Cybersecurity Implications: An OSINT Overview"
 date: 2026-03-15 03:30:00 -0600
 categories: [osint]
+excerpt: "Cyberattacks are no longer just isolated criminal events. An OSINT look at the March 2026 attack on medical tech company Stryker, the Handala group's claim of responsibility, and what it shows about geopolitical cyber risk."
 tags: [threat-intel, osint, handala, iran, healthcare, incident-analysis]
 ---
 
